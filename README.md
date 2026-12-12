@@ -8,8 +8,8 @@ I'm looking for a full-time role in software development, particularly in system
 
 ## Projects
 
-**Coderive** *(In Development, Private)*
-A complete programming language ecosystem built solo. Current work focuses on stabilizing the AST implementation, native assembly code generation, and an AOT compiler with partial JIT support.
+**Coderive** *(In Development, Functional, Private)*
+A programming language with its own compiler and bytecode virtual machine, built solo. It includes a full AST pipeline with static checking, a register-based VM, precompiled unit caching, and a standard library covering math, scientific math, and JSON. An AST-based interpreter is kept alongside the bytecode path and used to cross-check results. Current work focuses on stabilizing the language and its runtime.
 
 **DanexChat** *(In Development, Functional, Private)*
 A tool-calling conversational model built on a fine-tuned SmolLM2-360M-Instruct (Q4_K_S quantization), trained in Google Colab. The model is tuned to call tools such as calculation and search.
@@ -19,8 +19,8 @@ A web-based development frontend designed to support multiple backends, includin
 
 ## Technical Skills
 
-**Languages:** Java, Python, C++, Assembly
-**Domains:** Compiler design, programming language design, AI systems, developer tools, mobile development
+**Languages:** Java, Python, C++
+**Domains:** Compiler design, programming language design, bytecode virtual machines, AI systems, developer tools, mobile development
 **Tools:** Termux, Google Colab, Java NIDE
 
 ## Development Approach
